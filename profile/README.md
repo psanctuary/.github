@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/psanctuary/.github/main/profile/assets/banner-spore.svg">
-    <img alt="Psanctuary on GitHub: the decentralized, playful side of an inter-tradition mushroom church. Rooted in sincerity, cultivated by the mushroom." src="https://raw.githubusercontent.com/psanctuary/.github/main/profile/assets/banner-paper.svg" width="100%">
+    <img alt="Psanctuary on GitHub: a spore print in many colours turns slowly, in a grove: small mushrooms in the same colours rise from threads of mycelium along the foot, spores drift up from them, and lights travel the threads. The decentralized, playful side of an inter-tradition mushroom church. Rooted in sincerity, cultivated by the mushroom." src="https://raw.githubusercontent.com/psanctuary/.github/main/profile/assets/banner-paper.svg" width="100%">
   </picture>
 </p>
 
