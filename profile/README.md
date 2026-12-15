@@ -4,6 +4,7 @@
     <img alt="Psanctuary on GitHub: the decentralized, playful side of an inter-tradition mushroom church. Rooted in sincerity, cultivated by the mushroom." src="https://raw.githubusercontent.com/psanctuary/.github/main/profile/assets/banner-paper.svg" width="100%">
   </picture>
 </p>
+<p align="center"><sub><a href="https://psanctuary.github.io/replay/">Play it again</a></sub></p>
 
 <p align="center">
   <a href="https://www.psanctuary.org"><img alt="Website: psanctuary.org" src="https://img.shields.io/badge/website-psanctuary.org-74BCE0?style=flat-square"></a>
@@ -153,4 +154,4 @@ people who tend this community know it far better than any page can, and this sp
 <p align="center">
   <img alt="Psanctuary on GitHub as a constellation: thirteen small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/psanctuary/.github/main/profile/assets/banner-constellation.svg" width="100%">
 </p>
-<p align="center"><sub>One star for each repository.</sub></p>
+<p align="center"><sub>One star for each repository. <a href="https://psanctuary.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
